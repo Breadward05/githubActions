@@ -8,11 +8,3 @@ jobs:
   lab:
     name: Lab
     runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Print runner info
-        run: |
-          echo "OS: ${{ runner.os }}"
-          echo "Commit SHA: ${{ github.sha }}"
-          echo "Date: $(date -u)"
